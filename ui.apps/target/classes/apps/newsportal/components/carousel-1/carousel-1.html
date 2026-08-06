@@ -1,0 +1,17 @@
+<div class="hii">
+    <div data-sly-use.model="com.karthik.newsportal.core.models.CarouselModel" class="carousel-container">
+
+        <h2 data-sly-test="${model.text}">${model.text}</h2>
+        <p data-sly-test="${model.imagePath}">Path: ${model.imagePath}</p>
+
+        <div data-sly-list.slide="${model.slides}">
+            <div class="slide-item">
+                <h3>${slide.itemtext}</h3>
+                <ul data-sly-list.sub="${slide.subitems}">
+                    <li>${sub.subtext}</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</div>

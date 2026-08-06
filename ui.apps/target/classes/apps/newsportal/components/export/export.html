@@ -1,0 +1,18 @@
+
+
+<div class="hii">
+    <div data-sly-use.model="com.karthik.newsportal.core.models.Export" class="export-container">
+
+        <h2 data-sly-test="${model.text}">${model.text}</h2>
+        <p data-sly-test="${model.img}">Path: ${model.img}</p>
+
+        <div data-sly-list.slides="${model.slides}">
+            <div class="slides-item">
+                <h3>${slides.itemtext}</h3>
+        
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</div>

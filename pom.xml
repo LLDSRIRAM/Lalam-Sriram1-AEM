@@ -1148,6 +1148,13 @@ Bundle-DocURL:
         <scope>test</scope>
                     
       </dependency>
+
+      <dependency>
+            <groupId>com.adobe.cq</groupId>
+            <artifactId>com.adobe.cq.dam.cfm.api</artifactId>
+            <version>1.3.2</version>
+            <scope>provided</scope>
+        </dependency>
               
     </dependencies>
         

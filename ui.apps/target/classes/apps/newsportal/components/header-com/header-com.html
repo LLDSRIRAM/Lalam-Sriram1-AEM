@@ -1,0 +1,12 @@
+<sly data-sly-use.headerModel="com.karthik.newsportal.core.models.HeaderModel">
+hiiii
+
+<p>Selected Path: ${headerModel.path}</p>
+<p>Total Pages: ${headerModel.childPages.size}</p>
+
+<ul data-sly-list.page="${headerModel.childPages}">
+    <li>
+        <a href="${page.path}.html">${page.title}</a>
+    </li>
+</ul>
+</sly>

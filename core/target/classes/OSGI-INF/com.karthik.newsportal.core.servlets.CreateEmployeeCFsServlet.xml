@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.karthik.newsportal.core.servlets.CreateEmployeeCFsServlet">
+  <property name="sling.servlet.paths" type="String">/bin/newsportal/generate-employees</property>
+  <service>
+    <provide interface="javax.servlet.Servlet"/>
+  </service>
+  <implementation class="com.karthik.newsportal.core.servlets.CreateEmployeeCFsServlet"/>
+</scr:component>
