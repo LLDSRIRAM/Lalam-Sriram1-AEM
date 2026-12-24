@@ -1,0 +1,25 @@
+# Maven build outputs
+target/
+**/target/
+
+# Node / frontend dependencies
+node_modules/
+**/node_modules/
+ui.frontend/node/
+ui.frontend/dist/
+
+# JVM crash and replay logs
+hs_err_pid*.log
+replay_pid*.log
+
+# IDE / editor files
+.vscode/
+.idea/
+*.iml
+
+# AEM local runtime
+crx-quickstart/
+
+# OS files
+.DS_Store
+Thumbs.db

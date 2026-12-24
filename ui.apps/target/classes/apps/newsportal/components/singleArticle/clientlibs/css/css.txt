@@ -1,2 +1,0 @@
-#base=css
-singleArticle.css

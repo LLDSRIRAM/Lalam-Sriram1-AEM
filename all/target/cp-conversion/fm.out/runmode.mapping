@@ -1,5 +1,0 @@
-#File edited by the Apache Sling Content Package to Sling Feature converter
-#Tue Aug 04 12:40:06 IST 2026
-author=newsportal.all-author.json
-publish=newsportal.all-publish.json
-(default)=newsportal.all.json
