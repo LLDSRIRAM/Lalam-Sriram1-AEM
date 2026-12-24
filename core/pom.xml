@@ -102,12 +102,18 @@ Import-Package: \
             </plugin>
 
 
-            <plugin>
+    <plugin>
     <groupId>org.apache.felix</groupId>
     <artifactId>maven-bundle-plugin</artifactId>
     <extensions>true</extensions>
     <configuration>
         <instructions>
+            <!-- 1. Tell Sling to scan your models package -->
+            <Sling-Model-Packages>
+                com.karthik.newsportal.core.models
+            </Sling-Model-Packages>
+            
+            <!-- 2. Your existing package imports -->
             <Import-Package>
                 com.adobe.cq.dam.cfm.*;version="[1.0.0,2.0.0)",
                 *
@@ -127,11 +133,12 @@ Import-Package: \
             <scope>provided</scope>
         </dependency>
 
-        <dependency>
-            <groupId>com.adobe.cq</groupId>
-            <artifactId>core.wcm.components.core</artifactId>
-            <scope>test</scope>
-        </dependency>
+    <dependency>
+        <groupId>com.adobe.cq</groupId>
+        <artifactId>core.wcm.components.core</artifactId>
+<!-- Match your parent POM version if needed -->
+        <scope>provided</scope>
+    </dependency>
 
         <dependency>
             <groupId>uk.org.lidalia</groupId>

@@ -61,7 +61,7 @@ public class Export {
     }
 
         return slides.size() > 4 ? slides.subList(0, 4) : slides;
-}
+    }
 }
 
 // ---- url for the output for sling exporter--------

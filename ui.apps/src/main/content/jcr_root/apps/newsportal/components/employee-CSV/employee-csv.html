@@ -1,0 +1,27 @@
+<sly data-sly-use.model="com.karthik.newsportal.core.models.EmployeeCsvModel"/>
+
+<table class="cmp-table">
+
+    <thead>
+    <tr>
+        <th>Emp Id</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Location</th>
+    </tr>
+    </thead>
+
+    <tbody>
+
+    <tr data-sly-list.employee="${model.employees}">
+        <td>${employee.empId}</td>
+        <td>${employee.empName}</td>
+        <td>${employee.email}</td>
+        <td>${employee.phone}</td>
+        <td>${employee.location}</td>
+    </tr>
+
+    </tbody>
+
+</table>

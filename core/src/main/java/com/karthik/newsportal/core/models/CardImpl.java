@@ -7,6 +7,7 @@ import org.apache.sling.models.annotations.injectorspecific.OSGiService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+
 import com.karthik.newsportal.core.osgiservice.CardService;
 
 import javax.annotation.PostConstruct;
