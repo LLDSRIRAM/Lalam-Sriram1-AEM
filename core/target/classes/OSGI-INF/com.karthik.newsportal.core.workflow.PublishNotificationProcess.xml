@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.karthik.newsportal.core.workflow.PublishNotificationProcess">
-  <property name="process.label" type="String" value="Newsportal Publish Notification Process"/>
-  <service>
-    <provide interface="com.adobe.granite.workflow.exec.WorkflowProcess"/>
-  </service>
-  <implementation class="com.karthik.newsportal.core.workflow.PublishNotificationProcess"/>
-</scr:component>

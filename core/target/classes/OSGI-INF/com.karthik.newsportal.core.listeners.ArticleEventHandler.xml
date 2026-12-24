@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.karthik.newsportal.core.listeners.ArticleEventHandler">
-  <property name="event.topics" type="String" value="com/day/cq/replication"/>
-  <property name="event.filter(&amp;(type" type="String" value="ACTIVATE)(path=/content/newsportal/us/en/jan-pages/*))"/>
-  <service>
-    <provide interface="org.osgi.service.event.EventHandler"/>
-  </service>
-  <implementation class="com.karthik.newsportal.core.listeners.ArticleEventHandler"/>
-</scr:component>

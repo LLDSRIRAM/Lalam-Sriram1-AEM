@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.karthik.newsportal.core.services.EmployeeCFInitializer" immediate="true" activate="activate">
-  <reference name="resolverFactory" interface="org.apache.sling.api.resource.ResourceResolverFactory" field="resolverFactory"/>
-  <implementation class="com.karthik.newsportal.core.services.EmployeeCFInitializer"/>
-</scr:component>
