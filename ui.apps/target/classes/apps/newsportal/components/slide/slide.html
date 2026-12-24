@@ -1,0 +1,54 @@
+<div class="hii" data-sly-use.model="com.karthik.newsportal.core.models.Sliding" style="width: 80%; margin: 40px auto; position: relative;">
+         
+    <h2>${model.text}</h2>
+
+    <button class="carousel-btn prev-btn" onclick="window.aemCloudSliderMove(this, -1)" style="position: absolute; top: 50%; transform: translateY(-50%); left: -50px; background: #333; color: #fff; border: none; padding: 12px 18px; cursor: pointer; z-index: 10; border-radius: 50%; font-weight: bold; font-size: 18px;">&lt;</button>
+    <button class="carousel-btn next-btn" onclick="window.aemCloudSliderMove(this, 1)" style="position: absolute; top: 50%; transform: translateY(-50%); right: -50px; background: #333; color: #fff; border: none; padding: 12px 18px; cursor: pointer; z-index: 10; border-radius: 50%; font-weight: bold; font-size: 18px;">&gt;</button>
+
+    <div class="carousel-container" style="overflow: hidden; width: 100%;">
+
+        <div class="carousel-track" style="display: flex; flex-direction: row; gap: 20px; transition: transform 0.4s ease-in-out; width: 100%;">
+
+            <div class="slide" data-sly-repeat.slide="${model.slides}" style="flex: 0 0 calc((100% - 40px) / 3); min-width: calc((100% - 40px) / 3); box-sizing: border-box;">
+                <h3>${slide.itemtext}</h3>
+                <img src="${slide.img}" alt="${slide.itemtext}" style="width: 100%; height: 250px; object-fit: cover; display: block;">
+            </div>
+
+        </div>
+    </div>
+     
+    <script type="text/javascript">
+        // Expose function globally to bypass AEM Cloud Authoring lifecycle blocks
+        window.aemCloudSliderMove = window.aemCloudSliderMove || function(buttonElement, direction) {
+            // Traverse DOM upward to find the base component root scope
+            const componentRoot = buttonElement.closest('.hii');
+            if (!componentRoot) return;
+
+            const track = componentRoot.querySelector('.carousel-track');
+            const slides = componentRoot.querySelectorAll('.slide');
+            
+            const totalSlides = slides.length;
+            const visibleSlides = 3; // Number of images seen at one time
+            const maxIndex = totalSlides - visibleSlides;
+
+            // Retain slider index memory directly on the DOM element wrapper
+            let currentIndex = parseInt(track.getAttribute('data-current-idx') || '0', 10);
+            
+            currentIndex += direction;
+
+            // Strict boundary safety guards
+            if (currentIndex < 0) currentIndex = 0;
+            if (currentIndex > maxIndex) currentIndex = maxIndex;
+
+            track.setAttribute('data-current-idx', currentIndex);
+
+            // Dynamically evaluate layout slide measurements on request
+            const slideWidth = slides[0].getBoundingClientRect().width;
+            const gapSpacing = 20; 
+            const totalShift = currentIndex * (slideWidth + gapSpacing);
+
+            // Shift the track horizontally left/right
+            track.style.transform = 'translateX(-' + totalShift + 'px)';
+        };
+    </script>
+</div>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scr:component xmlns:scr="http://www.osgi.org/xmlns/scr/v1.3.0" name="com.karthik.newsportal.core.osgiservice.CardServiceImpl" immediate="true" activate="activate">
+  <property name="service.id" type="String" value="Card Service"/>
+  <property name="service.description" type="String" value="This service reads values from Card Configuration"/>
+  <service>
+    <provide interface="com.karthik.newsportal.core.osgiservice.CardService"/>
+  </service>
+  <implementation class="com.karthik.newsportal.core.osgiservice.CardServiceImpl"/>
+</scr:component>

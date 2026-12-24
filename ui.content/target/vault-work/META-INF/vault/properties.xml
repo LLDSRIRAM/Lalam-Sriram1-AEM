@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+<comment>Newsportal - UI content</comment>
+<entry key="allowIndexDefinitions">false</entry>
+<entry key="acHandling">merge</entry>
+<entry key="dependencies-locations">com.karthik.newsportal:newsportal.ui.apps:1.0.0-SNAPSHOT=maven:com.karthik.newsportal:newsportal.ui.apps:1.0.0-SNAPSHOT:zip</entry>
+<entry key="created">2026-08-04T12:41:57.853Z</entry>
+<entry key="groupId">com.karthik.newsportal</entry>
+<entry key="description">UI content package for Newsportal</entry>
+<entry key="version">1.0.0-SNAPSHOT</entry>
+<entry key="packageType">content</entry>
+<entry key="requiresRoot">false</entry>
+<entry key="dependencies">com.karthik.newsportal:newsportal.ui.apps:1.0.0-SNAPSHOT</entry>
+<entry key="cloudManagerTarget">none</entry>
+<entry key="name">newsportal.ui.content</entry>
+<entry key="artifactId">newsportal.ui.content</entry>
+<entry key="group">com.karthik.newsportal</entry>
+</properties>

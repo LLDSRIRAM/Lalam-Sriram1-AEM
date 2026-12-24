@@ -1,0 +1,7 @@
+com\karthik\newsportal\core\testcontext\AppAemContext$1.class
+com\karthik\newsportal\core\listeners\SimpleResourceListenerTest.class
+com\karthik\newsportal\core\servlets\SimpleServletTest.class
+com\karthik\newsportal\core\models\HelloWorldModelTest.class
+com\karthik\newsportal\core\schedulers\SimpleScheduledTaskTest.class
+com\karthik\newsportal\core\filters\LoggingFilterTest.class
+com\karthik\newsportal\core\testcontext\AppAemContext.class
